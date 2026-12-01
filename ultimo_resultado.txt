@@ -1,14 +1,14 @@
 
-Findes más baratos BCN ⇄ SVQ (2026-12-01 → 2026-12-31)
+Findes más baratos BCN ⇄ SVQ (2026-12-02 → 2026-12-31)
 
    TOTAL  IDA                                VUELTA                            
- 147.47€  Sat 19/12 06:00 111.75€ Ryanair    Mon 21/12 08:25  35.72€ Ryanair   
- 148.57€  Fri 18/12 05:50 112.85€ Ryanair    Mon 21/12 08:25  35.72€ Ryanair   
- 149.67€  Sat 12/12 06:00  66.65€ Ryanair    Mon 14/12 20:25  83.02€ Ryanair   
- 156.27€  Fri 11/12 05:50  73.25€ Ryanair    Mon 14/12 20:25  83.02€ Ryanair   
- 161.77€  Sat 19/12 06:00 111.75€ Ryanair    Sun 20/12 20:00  50.02€ Ryanair   
+ 132.07€  Sat 19/12 20:50 101.85€ Ryanair    Mon 21/12 20:25  30.22€ Ryanair   
+ 133.17€  Fri 11/12 05:50  58.95€ Ryanair    Mon 14/12 20:25  74.22€ Ryanair   
+ 143.07€  Fri 18/12 05:50 112.85€ Ryanair    Mon 21/12 20:25  30.22€ Ryanair   
+ 147.47€  Sat 12/12 06:00  73.25€ Ryanair    Mon 14/12 20:25  74.22€ Ryanair   
+ 151.87€  Sat 19/12 20:50 101.85€ Ryanair    Sun 20/12 20:00  50.02€ Ryanair   
+ 162.87€  Fri 11/12 05:50  58.95€ Ryanair    Sun 13/12 11:20 103.92€ Ryanair   
  162.87€  Fri 18/12 05:50 112.85€ Ryanair    Sun 20/12 20:00  50.02€ Ryanair   
- 169.47€  Sat 12/12 06:00  66.65€ Ryanair    Sun 13/12 11:20 102.82€ Ryanair   
- 176.07€  Fri 11/12 05:50  73.25€ Ryanair    Sun 13/12 11:20 102.82€ Ryanair   
- 177.17€  Sat 26/12 20:50 111.75€ Ryanair    Mon 28/12 20:25  65.42€ Ryanair   
- 185.97€  Fri 04/12 05:50 111.75€ Ryanair    Sun 06/12 20:00  74.22€ Ryanair   
+ 166.17€  Fri 04/12 05:50  91.95€ Ryanair    Sun 06/12 20:00  74.22€ Ryanair   
+ 174.97€  Fri 04/12 05:50  91.95€ Ryanair    Mon 07/12 08:25  83.02€ Ryanair   
+ 177.17€  Sat 12/12 06:00  73.25€ Ryanair    Sun 13/12 11:20 103.92€ Ryanair   
